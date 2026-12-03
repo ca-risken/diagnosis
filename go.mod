@@ -6,7 +6,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.18.0
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.20.8
 	github.com/ca-risken/common/pkg/logging v0.0.0-20221119073224-9db027bda6f8
-	github.com/ca-risken/common/pkg/portscan v0.0.0-20230501023912-29382763676f
+	github.com/ca-risken/common/pkg/portscan v0.0.0-20261203055155-68767323c0c8
 	github.com/ca-risken/common/pkg/profiler v0.0.0-20221119073224-9db027bda6f8
 	github.com/ca-risken/common/pkg/sqs v0.0.0-20221119073224-9db027bda6f8
 	github.com/ca-risken/common/pkg/tracer v0.0.0-20230727031236-b35703d5c59d
