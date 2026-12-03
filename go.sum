@@ -57,6 +57,8 @@ github.com/ca-risken/common/pkg/logging v0.0.0-20221119073224-9db027bda6f8 h1:U9
 github.com/ca-risken/common/pkg/logging v0.0.0-20221119073224-9db027bda6f8/go.mod h1:lUCE46TDzshDpI8Et+U806+ycG3LhMuBLrhemEJdSe0=
 github.com/ca-risken/common/pkg/portscan v0.0.0-20230501023912-29382763676f h1:pljBR4QIGLjyXx1G5FpZp+cY/IXaaRc8txWIvTtiDpE=
 github.com/ca-risken/common/pkg/portscan v0.0.0-20230501023912-29382763676f/go.mod h1://DwmA3zKH26hJBuEKYlWOeEjWRhQU7owMMgf71o+1Q=
+github.com/ca-risken/common/pkg/portscan v0.0.0-20261203055155-68767323c0c8 h1:FP0jvCPM/jpcMVqCNkDtCj3bcjShGkZZgqbLzerGluA=
+github.com/ca-risken/common/pkg/portscan v0.0.0-20261203055155-68767323c0c8/go.mod h1:i575hkSQgChFn5r38q+AhEJhohuwMB7/u/CEm88dU78=
 github.com/ca-risken/common/pkg/profiler v0.0.0-20221119073224-9db027bda6f8 h1:7V/j0vIkGg/FKKUB+LFaOtY0/AKszpiNJy9tou/73Eg=
 github.com/ca-risken/common/pkg/profiler v0.0.0-20221119073224-9db027bda6f8/go.mod h1:/U/wZ+4lsT9oDDRT2Kp4XDcfVt6qaF9PmzRpbpxERko=
 github.com/ca-risken/common/pkg/sqs v0.0.0-20221119073224-9db027bda6f8 h1:qkGWlFgaOYeqPhvfn+5FMGfoj2ut02TDpYblwatvB1I=
